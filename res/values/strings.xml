@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Liquid Glass</string>
+    <string name="settings_title">Liquid Glass Settings</string>
+    <string name="choose_wallpaper">Choose from Gallery</string>
+    <string name="reset_defaults">Reset to Defaults</string>
+    <string name="set_default_home">Set as Default Launcher</string>
+</resources>

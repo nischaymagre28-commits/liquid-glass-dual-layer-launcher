@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Back vibrant tilted blue plate -->
+    <group
+        android:pivotX="47"
+        android:pivotY="50"
+        android:rotation="-14">
+        <path
+            android:fillColor="#2F8CFF"
+            android:pathData="M34,30h26a9,9 0 0,1 9,9v26a9,9 0 0,1 -9,9h-26a9,9 0 0,1 -9,-9v-26a9,9 0 0,1 9,-9z" />
+    </group>
+    <!-- Front frosted glass rounded square -->
+    <path
+        android:fillColor="#CC93C5FD"
+        android:strokeColor="#F2FFFFFF"
+        android:strokeWidth="1.8"
+        android:pathData="M45,38h26a10,10 0 0,1 10,10v24a10,10 0 0,1 -10,10h-26a10,10 0 0,1 -10,-10v-24a10,10 0 0,1 10,-10z" />
+    <!-- Specular drop orb -->
+    <path
+        android:fillColor="#EFFFFFFF"
+        android:pathData="M50,51a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0z" />
+    <!-- Glass mountain wave -->
+    <path
+        android:fillColor="#DDF0F9FF"
+        android:pathData="M40,73c5,-10 12,-14 17,-7c4,5 9,-8 14,-2c3,3 5,6 5,9c0,4 -4,6 -8,6h-22c-5,0 -8,-2 -6,-6z" />
+</vector>
