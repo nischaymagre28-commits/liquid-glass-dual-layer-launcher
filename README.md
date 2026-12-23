@@ -28,7 +28,9 @@ A lightweight, crash-shielded, **dual-layer frosted liquid glass** Android HOME 
 
 ## Download APK
 
-Grab the latest signed APK from the [**Releases**](../../releases/latest) page.
+Download the signed 85 KB universal APK directly:
+
+- **[LiquidGlassLauncher.apk (v1.0.0)](https://github.com/nischaymagre28-commits/liquid-glass-dual-layer-launcher/raw/main/releases/LiquidGlassLauncher.apk)**
 
 ## Build from Source
 

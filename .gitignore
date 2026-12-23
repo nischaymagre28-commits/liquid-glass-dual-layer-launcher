@@ -3,4 +3,5 @@ build/
 *.keystore
 *.idsig
 .DS_Store
-LiquidGlassLauncher.apk
+/LiquidGlassLauncher.apk
+
